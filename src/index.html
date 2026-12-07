@@ -4,12 +4,30 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Todo List</title>
-    <script src="./index.js" defer></script>
+    <link rel="stylesheet" href="./sidebar.css" />
+    <link rel="stylesheet" href="./overview.css" />
   </head>
   <body>
     <div id="sidebar">
-      
-
+      <div id="header">
+      <h1 id="heading">JUST DO IT</h1>
+      <p>Be Consistent.</p>
+      </div>
+      <div class="sidebar-item" id="overview-sidebar-item">
+        <img class="sidebar-image" src="./assets/overview.svg">
+        <h3>Overview</h3>
+      </div>
+      <div class="sidebar-item" id="tasks-sidebar-item">
+        <img class="sidebar-image" src="./assets/calendar-check.svg">
+        <h3>My Tasks</h3>
+      </div>
+      <div class="sidebar-item" id="projects-sidebar-item">
+        <img class="sidebar-image" src="./assets/project-icon.svg">
+        <h3>Projects</h3>
+      </div>
+      <div class="sidebar-item">
+        <img class="sidebar-image" src="./assets/productive-person.svg" id="final-image">
+      </div>
     </div>
     <div id="content">
 
@@ -17,5 +35,6 @@
     <footer>
 
     </footer>
+    <script type="module" src="./index.js"></script>
   </body>
 </html>

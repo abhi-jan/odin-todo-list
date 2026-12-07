@@ -1,0 +1,52 @@
+#sidebar {
+  flex-shrink: 0;
+}
+
+#content {
+  flex: 1;
+  padding: 32px;
+}
+
+#task-summary {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+#total-tasks,
+#in-progress-tasks,
+#completed-tasks {
+  flex: 1;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+#total-tasks {
+  background-color: #f3f4f6;
+}
+
+#in-progress-tasks {
+  background-color: #e5e7eb;
+}
+
+#completed-tasks {
+  background-color: #d1d5db;
+}
+
+#projects,
+#upcoming-tasks {
+  min-height: 80px;
+  margin-bottom: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #f3f4f6;
+}
+
+#total-tasks,
+#in-progress-tasks,
+#completed-tasks,
+#projects,
+#upcoming-tasks {
+  border: 3px solid #000;
+}
