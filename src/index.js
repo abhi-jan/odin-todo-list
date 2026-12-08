@@ -1,6 +1,9 @@
 import { overview } from "./overview.js"
 import { tasks } from "./tasks.js"
 import { projects } from "./projects.js"
+import { loadFromLocalStorage } from "./localstorage.js"
+
+loadFromLocalStorage()
 
 const content = document.getElementById("content")
 
